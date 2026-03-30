@@ -1,0 +1,13 @@
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\bin\Debug\familyBudget.exe.config
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\bin\Debug\familyBudget.exe
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\bin\Debug\familyBudget.pdb
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.csproj.AssemblyReference.cache
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.AddOrEditForm.resources
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.Form1.resources
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.Properties.Resources.resources
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.csproj.GenerateResource.cache
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.csproj.CoreCompileInputs.cache
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.exe
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.pdb
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.AddExpense.resources
+C:\Users\lobanov_d\source\repos\familyBudget\familyBudget\obj\Debug\familyBudget.AddIncome.resources

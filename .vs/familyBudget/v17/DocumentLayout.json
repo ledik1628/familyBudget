@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\klg\\Desktop\\familyBudget\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\multiclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\multiclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\addoreditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\addoreditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|c:\\users\\klg\\desktop\\familybudget\\familybudget\\addexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\addexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|c:\\users\\klg\\desktop\\familybudget\\familybudget\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\addexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\addexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\addoreditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\addoreditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\addincome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\addincome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|C:\\Users\\klg\\Desktop\\familyBudget\\familybudget\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E7688C-6EFF-4B48-BFB9-F8DACD854572}|familyBudget\\familyBudget.csproj|solutionrelative:familybudget\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 149,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Form1.cs",
+              "RelativeDocumentMoniker": "familyBudget\\Form1.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Form1.cs",
+              "RelativeToolTip": "familyBudget\\Form1.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAQwBMAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:35:07.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Form1.cs",
+              "RelativeDocumentMoniker": "familyBudget\\Form1.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "familyBudget\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:29:40.323Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Income.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Income.cs",
+              "RelativeDocumentMoniker": "familyBudget\\Income.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Income.cs",
+              "RelativeToolTip": "familyBudget\\Income.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:21:22.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddIncome.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddIncome.cs",
+              "RelativeDocumentMoniker": "familyBudget\\AddIncome.cs",
+              "ToolTip": "C:\\Users\\lobanov_d\\source\\repos\\familyBudget\\familyBudget\\AddIncome.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\lobanov_d\\source\\repos\\familyBudget\\familyBudget\\AddIncome.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:06:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Person.cs",
+              "RelativeDocumentMoniker": "familyBudget\\Person.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Person.cs",
+              "RelativeToolTip": "familyBudget\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:12:34.745Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 218,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddExpense.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddExpense.cs",
+              "RelativeDocumentMoniker": "familyBudget\\AddExpense.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddExpense.cs",
+              "RelativeToolTip": "familyBudget\\AddExpense.cs",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAowF8AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T11:03:20.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddExpense.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddExpense.cs",
+              "RelativeDocumentMoniker": "familyBudget\\AddExpense.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddExpense.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "familyBudget\\AddExpense.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:59:30.308Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddOrEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddOrEditForm.cs",
+              "RelativeDocumentMoniker": "familyBudget\\AddOrEditForm.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddOrEditForm.cs",
+              "RelativeToolTip": "familyBudget\\AddOrEditForm.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:07:12.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddOrEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddOrEditForm.cs",
+              "RelativeDocumentMoniker": "familyBudget\\AddOrEditForm.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\AddOrEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "familyBudget\\AddOrEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:46:55.46Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Expense.cs",
+              "RelativeDocumentMoniker": "familyBudget\\Expense.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\Expense.cs",
+              "RelativeToolTip": "familyBudget\\Expense.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:15:58.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MultiClass.cs",
+              "DocumentMoniker": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\MultiClass.cs",
+              "RelativeDocumentMoniker": "familyBudget\\MultiClass.cs",
+              "ToolTip": "C:\\Users\\klg\\Desktop\\familyBudget\\familyBudget\\MultiClass.cs",
+              "RelativeToolTip": "familyBudget\\MultiClass.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:26:19.141Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
